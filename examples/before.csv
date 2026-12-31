@@ -1,0 +1,4 @@
+mac,ip,hostname
+02:00:00:00:00:01,192.0.2.10,example-laptop
+02:00:00:00:00:02,192.0.2.20,example-printer
+02:00:00:00:00:03,192.0.2.30,example-tablet
