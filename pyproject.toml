@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netwatch-inventory"
+version = "0.1.0"
+description = "Offline network inventory snapshot comparison with local review alerts"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["network-inventory", "dhcp", "asset-management", "security"]
+[project.scripts]
+netwatch-inventory = "netwatch_inventory.__main__:main"
+[tool.setuptools.packages.find]
+include = ["netwatch_inventory*"]
